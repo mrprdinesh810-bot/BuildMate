@@ -2,7 +2,7 @@
 
 Guide beginners from an idea to a tested app, game, website, tool, film or invention.
 
-BuildMate (`v1.5`) is an AI agent skill designed for staged project builds or recovery of apps, games, sites, films, and tools.
+BuildMate (`v1.6`) is an AI agent skill designed to guide beginners from an idea to tested apps, sites, games, media, or tools—plus changes and recovery.
 
 ## Repository Structure
 

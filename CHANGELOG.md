@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.6.0] - 2026-12-18
+
+### Changed
+- Upgraded BuildMate skill files from v1.5 to v1.6 (`SKILL.md`, `references/`, `assets/`, `scripts/`).
+- Replaced `START-HERE.txt`, `Prompt.html`, `assets/local-test.txt`, and `scripts/boundary_demo.py` with `START.md`, `assets/Acceptance.json`, `scripts/adapt.py`, and `scripts/host.py`.
+- Expanded `scripts/selftest.py` (8 `unittest` checks), `scripts/bridge.py`, `references/portable.md`, `references/plan.md`, `references/test.md`, and `references/modes.md`.
+
 ## [1.5.0] - 2026-12-17
 
 ### Changed

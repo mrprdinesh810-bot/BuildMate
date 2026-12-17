@@ -1,3 +1,3 @@
-# Choice
-
-Explain the decision in one sentence. Compare compatible options by user impact, downside and cost. Recommend one with reasons, include other choices and ask. Confirm language before frameworks, then engine, storage, architecture, model, libraries, design, tests and release where relevant. Record what the user chose and why. Explicit “you decide” covers the stated choice only. Explain conflicts before changing any decision.
+# Choices
+Ask which language to use before frameworks. Offer a short comparison, your recommendation, costs and trade-offs. Let the user choose or explicitly delegate. Keep decisions and rationale. Reopen only on a real conflict.
+For a critical dependency or AI model first filter candidates by license, cost, hardware, required languages and offline constraints. Compare feasible options on the same inputs and settings. Record accuracy, latency and memory with failures. Separate tuning examples from unseen evaluation. A single synthetic input or unavailable target device leaves selection provisional. Explain uncertainty before integration.

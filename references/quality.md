@@ -1,9 +1,10 @@
-# Review the actual result
-From one sentence infer a proposed finish line, assumptions, audience and one risky user journey. Ask first about conflicting requirements or choices changing scope, safety or cost. Offer a concrete default and explain its impact. Keep a small approved sample before scaling creative work.
-Before generating, freeze checks and thresholds with the host. Define expected result, test input, target environment and evidence. Keep separate unseen inputs. Compare working baseline against one change under equal conditions. Reject regressions. Model self-ratings are suggestions. Preserve dissenting user feedback.
-- Voice: separate dictation, commands and playback. Compare compatible offline engines on identical held-out recordings, multiple speakers, Tamil, English and mixed speech as relevant, quiet and traffic. Measure word errors, names, numbers, latency, RAM and unwanted commands on target hardware. Compare raw and denoised. Check live mic, cancellation and cursor insertion. Never infer accuracy from one sample. Do not upload recordings without permission.
-- Web/app: replace dummy content for release. Test keyboard, mobile, invalid data, persistence, clean install, restart, permissions and recovery. Test extensions loaded in a disposable browser profile with real navigation and pause. Mocks alone cannot verify integration.
-- Games/3D: play an entire match or each story route. Test reset, collision, frame times on target hardware, imports, scale and materials. Verify network play only when requested.
-- Media: inspect decoded export, first and last frame times and audio end against agreed tolerance. Re-export from the editor after a fix. Review pacing, clarity, sync and rights separately. Ask for human judgement on the sample.
-- Automation: test preview, duplicate requests, interruption, rollback and denied actions in isolation.
-Save confirmed feedback by project only with memory enabled. Record symptom, example, expected change and regression check. Never store secrets or infer global preferences.
+# Pick only matching risks
+- Site/UI: test keyboard, reduced motion, smallest width, contrast and final contact/content. Sample identities cannot pass real contact.
+- App/extension: test installed build, permissions denied and granted, persistence and background/restart on target. Identify mocks.
+- Game: define local vs online, test inputs, complete win/lose/replay, collisions and frame pacing. Human review for feel.
+- Media: check actual export against timeline, end timestamps plus packet durations and sync. Check transitions, motion, readability and listening. For 3D inspect materials, geometry and collision in target engine.
+- Speech/ML: compare a baseline with alternatives on the same held-out set. Log word errors, false activations, latency and hardware. Synthetic samples alone cannot prove live accuracy. Never constrain open dictation to known answers.
+- Automation/backend: check least privilege, repeat, interruption, rollback, session expiry and concurrent requests in isolation.
+- Research: reproduce baseline, vary inputs and seeds, record negative results and restrict claims to tested conditions.
+- Story: traverse all branches, restart, test continuity. Ask a reader to judge emotion.
+Human review: one local review sheet listing task, exact file to open, steps, expected result, evidence, limitations and verdict/notes. Offer offline export. Don't send feedback externally without permission.

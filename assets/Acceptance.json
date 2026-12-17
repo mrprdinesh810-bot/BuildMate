@@ -1,0 +1,1 @@
+{"target":"professional","requirements":[{"id":"F01","outcome":"A returning user can reopen a saved draft on the agreed device","checks":{"F01-reopen":"device","F01-corrupt":"code","F01-polish":"human"},"rollback":"Restore a verified draft snapshot"}]}

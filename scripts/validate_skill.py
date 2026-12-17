@@ -18,7 +18,7 @@ if not m:p.error('Need frontmatter and body')
 for key in ('name','description'):
     if len(re.findall('(?m)^'+key+r':[ \t]*\S',m[1]))!=1:p.error('Check '+key)
 if a.buildmate:
-    topics = 'idea questions choice research prepare setup compatibility vault skills security skillspector-setup modes resume save plan build film fix test deliver quality portable change'.split()
+    topics = 'idea questions choice research prepare setup compatibility vault skills security skillspector-setup modes resume save plan build film portable quality fix test deliver change'.split()
     for topic in topics:
         if not re.search(r'(?<![\w-])'+topic+r'(?![\w-])',m[2]):p.error('Unrouted '+topic)
         body=read('references/'+topic+'.md')
@@ -27,5 +27,5 @@ if a.buildmate:
     for required in ('Guided','SkillSpector','three failed','manual tests'):
         if required not in m[2]:p.error('Review missing control: '+required)
     for name in 'PROJECT TECHNICAL PLAN PROGRESS HANDOFF security-report'.split():read('assets/'+name+'.md')
-    for tool in 'attempt_limit check_environment inspect_repository scan_skill search_skills check_film validate_skill'.split():read('scripts/'+tool+'.py')
+    for tool in 'attempt_limit check_environment inspect_repository scan_skill search_skills check_film bridge adapt host selftest validate_skill'.split():read('scripts/'+tool+'.py')
 print('Structure OK. Behavior and security require separate tests.')
