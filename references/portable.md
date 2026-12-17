@@ -1,0 +1,8 @@
+# Portable use
+Use the host's trusted instruction field for assets/Portable.txt. If unavailable, paste it before the request as best effort. For a custom UI call scripts/bridge.py with UTF-8 JSON stdin containing task, optional stage (one guide filename without extension), checkpoint and limit (instruction characters). Python example from the extracted folder:
+    
+    from scripts.bridge import messages
+    turns = messages("Build an offline dictation app", "quality", "Windows, 16 GB RAM")
+
+Map turns[0]["content"] to the host's instruction field and turns[1]["content"] to user input. Use the model's own chat template. Do not duplicate this prefix each turn. Use the actual tokenizer on the complete rendered request, reserve output room and send only recent changes. Log model, input, output and cached tokens if available. Never derive tokens from account limits. Keep host permissions and retry counters outside model text. No automatic network or command execution by this bridge.
+Before building, freeze policy.json e.g. {"launch":"real","design":"human"}. A trusted tester supplies records.json e.g. {"launch":{"kind":"real","sha256":"replace with actual artifact SHA256","passed":true,"evidence":"launch log"}}. Run python scripts/bridge.py verify product.zip policy.json records.json. Nonzero exit or missing human review means HOLD. Only the host may write trusted inputs. Verify log content separately. The helper checks structure and artifact identity, cannot authenticate evidence or publish. Reject duplicate IDs before serialization. For offline usage keep project notes local. Explicitly opt in to any data transfer.

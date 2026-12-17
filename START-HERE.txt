@@ -1,0 +1,12 @@
+BuildMate 1.5  |  Quick start
+
+1. ZIP extract பண்ணுங்க. Skill folders support இருந்தால் buildmate folder பயன்படுத்துங்க. பழைய 1.4 backup வச்சுக்கங்க.
+2. ChatGPT, Claude, Gemini அல்லது local chat-ல் Prompt.html open செய்து stage தேர்வு பண்ணுங்க. Copy பண்ணி instructions பகுதியில் paste செய்யுங்க. அது இல்லையென்றால் முதல் message-ஆக paste பண்ணி project idea சேர்க்கவும்.
+3. Custom laptop UI integration → references/portable.md. Python 3.10+ recommended. Run python scripts/selftest.py inside this folder.
+4. Voice test project-க்கு quality stage. ஒரு sentence கொடுத்து தொடங்கலாம். Example: Windows-ல் offline Tamil-English typing வேண்டும். Ask only essential questions. Define tests before coding.
+5. With small output limits ask for one function at a time and omit long explanations. Reject incomplete code. Send the failing input and expected result. Re-run real tests.
+
+Limits
+This is a portable workflow. It does not train weights, grant tools, provide a speech engine, or guarantee model compliance. The short prompt omits specialist instructions. Include security for imports, film for media, quality for acceptance. Keep approvals and verification outside the model. No test of hosted providers or Windows hardware. Existing optional scripts may need additional tools. The offline prompt page contains embedded guide copies. Regenerate it after editing guides.
+Pilot: Qwen2.5-0.5B-Instruct ONNX q4 on Linux. See assets/local-test.txt. Token counts exclude conversation and chat template. Pilot prompts used 64 output tokens, greedy generation. One response is insufficient to establish reliability.
+Correction to pilot settings: first two coding attempts were capped at 64 tokens. Final retry used 256. See scripts/boundary_demo.py. Do not deploy the generated example.

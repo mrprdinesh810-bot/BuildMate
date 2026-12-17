@@ -1,3 +1,2 @@
-# Save a step
-Memory off means no notes. Otherwise update only changed sections and immediately refresh HANDOFF.md before any pause. Cover successes, failures, test outcomes, decisions, blocked actions, mode changes and pending questions. A step is a meaningful action, not every token. Before long operations mark in progress. After a crash recheck unfinished work.
-Record evidence and counters first in PROGRESS.md. Link requirement, task and test IDs. Write the latest handoff last using atomic replacement where supported. Preserve unrelated content, history and user edits. Read back changed fields and compare the step ID. If writing fails state what was lost and provide a compact continuation summary in chat. Claim persistence only after successful readback.
+# Save
+Enabled only. Mark long tasks in progress. Update changed sections. Link IDs. Append evidence and counters to PROGRESS.md then refresh HANDOFF.md after steps, decisions, tests, mode changes, errors and blockers. Preserve history. Prefer atomic writes. Verify fields and step ID by readback. Report failures with recovery summary.
