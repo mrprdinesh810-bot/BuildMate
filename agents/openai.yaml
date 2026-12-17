@@ -1,0 +1,14 @@
+interface:
+  display_name: BuildMate
+  short_description: Build your idea with AI, one tested step at a time
+  default_prompt: Use $buildmate to guide my project. Start by confirming what you
+    understood and wait for me.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

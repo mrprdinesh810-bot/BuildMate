@@ -1,0 +1,2 @@
+# One step
+Check whether already done. State purpose, owner, dependency, expected result and recovery. Inspect impact and reuse compatible components. Preserve a working baseline. Isolate uncertain experiments. Make one small change. Use test.md before requesting user involvement. Save verified working copies separately from notes. When enabled update handoff even on failure. Report task, evidence, pending checks and next action. Wait in Guided. In Autonomous continue only within authorized verified scope.
