@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.8.0] - 2026-12-18
+
+- Added project-specific discovery, selective guide sections and explicit checks for overlooked decisions.
+- Added performance, interruption recovery and visual review guidance.
+- Updated the optional Python host to require stage audits and hold missing evidence or outstanding human checks. See references/portable.md for migration.
+- Expanded offline helper tests to 22. Includes the intervening v1.7 routing and decision updates.
+
 ## [1.6.0] - 2026-12-18
 
 ### Changed

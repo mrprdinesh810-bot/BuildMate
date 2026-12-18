@@ -4,14 +4,28 @@ from contextlib import contextmanager
 import time,json,sys,hashlib,re
 ROOT=Path(__file__).resolve().parents[1]
 
-def prompt(route):
+def prompt(route, section='brief', retained_core=None):
     if not re.fullmatch('[a-z][a-z-]*',route):
         raise ValueError('invalid route')
     path=ROOT/'references'/(route+'.md')
     if path.is_symlink() or path.resolve().parent!=ROOT/'references':
         raise ValueError('invalid guide')
-    text=(ROOT/'SKILL.md').read_text(encoding='utf8')+'\n'+path.read_text(encoding='utf8')
-    return dict(route=route,instructions=text,bytes=len(text.encode()))
+    core=(ROOT/'SKILL.md').read_text(encoding='utf8')
+    digest=hashlib.sha256(core.encode()).hexdigest()
+    guide=path.read_text(encoding='utf8')
+    if route in ('security','skills','skillspector-setup','vault','portable','compatibility'):
+        section='full'
+    if section!='full':
+        pieces=re.split(r'^## ([a-z-]+)$', guide, flags=re.M)
+        sections=dict(zip(pieces[1::2],pieces[2::2]))
+        guide=pieces[0].rstrip()
+        if section!='brief':
+            if section not in sections:raise ValueError('unknown section')
+            guide+='\n## '+section+sections[section]
+    text=('' if retained_core==digest else core+'\n')+guide
+    size=len(text.encode())
+    return dict(route=route,section=section,instructions=text,bytes=size,
+                estimated_tokens=(size+3)//4,core_sha256=digest,core_sent=retained_core!=digest)
 
 def permit(action,approved=False):
     return action in ('spend','delete','publish','share-private') and approved is True
@@ -53,8 +67,8 @@ def strict(pairs):
     return dict(pairs)
 
 if __name__=='__main__':
-    if len(sys.argv)==3 and sys.argv[1]=='prompt':
-        print(json.dumps(prompt(sys.argv[2]),ensure_ascii=True))
+    if len(sys.argv) in (3,4) and sys.argv[1]=='prompt':
+        print(json.dumps(prompt(*sys.argv[2:]),ensure_ascii=True))
     elif len(sys.argv)==5 and sys.argv[1]=='verify':
         h=hashlib.sha256()
         with open(sys.argv[2],'rb') as f:
@@ -62,4 +76,15 @@ if __name__=='__main__':
         gaps=check(*(json.loads(Path(p).read_text(encoding='utf8'),object_pairs_hook=strict) for p in sys.argv[3:]),h.hexdigest())
         print(json.dumps({'status':'HOLD' if gaps else 'records matched','gaps':gaps}))
         sys.exit(int(bool(gaps)))
-    else:sys.exit('prompt ROUTE | verify FILE CONTRACT.json EVIDENCE.json')
+    else:sys.exit('prompt ROUTE [SECTION] | verify FILE CONTRACT.json EVIDENCE.json')
+
+def usage(row, response, **values):
+    """Optional metrics only. Record counts without prompt text or content."""
+    row.update(route=response['route'],section=response['section'],
+               instruction_bytes=response['bytes'],estimated_tokens=response['estimated_tokens'])
+    for key in ('input_tokens','cached_input_tokens','output_tokens','calls','runs','fixes'):
+        v=values.get(key)
+        if v is not None and (type(v)!=int or v<0):raise ValueError(key)
+        row[key]=v
+    if row['input_tokens'] is not None and row['output_tokens'] is not None:
+        row['tokens']=row['input_tokens']+row['output_tokens']

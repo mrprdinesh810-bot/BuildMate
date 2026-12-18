@@ -1,4 +1,7 @@
-# One incident
+# Fix
+Track by cause, operation and target across tools, sessions and modes. Count first failure, equivalent runs and internal retries. Log Retry ID FIXES MAX_FAILED_RUNS immediately. Reproduce minimally. Retry only with new evidence. Second run needs a correction, third a justified alternative. Stop at three failures on either counter or earlier without evidence. Report and await decision. Verify recovery.
+Log cause, evidence, change and outcome immediately. Test edits require a reason, before/after checks and proof coverage remains intact. Preserve original criteria. Never bypass permission boundaries to retry.
+## details
 Group by operation, target and cause. Count the first failure as run 1. Equivalent commands share counts across wrappers, flags, modes, tools and sessions. Include internal retries. Disable automatic retries where possible.
 One hypothesis, minimal correction and retest form a repair. Count failed fixes across commands, including abandoned corrections. A failed retest can raise both counters. Record immediately in conversation and, if enabled, PROGRESS.md and HANDOFF.md as Retry ID FIXES MAX_FAILED_RUNS (one line per open incident).
 Before retrying check both totals. Optional: python scripts/attempt_limit.py --handoff PATH --incident ID or supply two integers. Only exit 0 permits consideration. This reads counts, never intercepts commands.

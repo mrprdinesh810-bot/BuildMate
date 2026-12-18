@@ -1,4 +1,6 @@
 # Film
+For media use details before production. Verify real duration, motion, audio, continuity and rights. Technical checks cannot judge artistic quality.
+## details
 Identify duration, format, subjects and source rules. Code-only production can mean procedural generation or scripted editing of permitted assets. Clarify conflicts. For live action require camera footage. Identify reference-only stills, animated photos and synthetic elements honestly. For procedural scenes use perspective, anatomy, depth, coherent lighting and one animation/audio clock.
 
 Map hook, turn and payoff to timecodes. Give each shot a subject, movement, framing, transition and sound cue. Match direction, light and scale across cuts. Check reference identity and avoid unsupported species labels. Track source URL, creator, rights evidence, edits and required credit for each external asset. Verify permission for intended use before inclusion. Replace unclear material or flag a blocker. Preserve credits and required marks.

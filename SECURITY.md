@@ -4,6 +4,7 @@
 
 | Version | Supported |
 | ------- | --------- |
+| 1.8.x   | Yes       |
 | 1.6.x   | Yes       |
 | 1.5.x   | Security fixes only |
 | 1.1.x   | Security fixes only |
