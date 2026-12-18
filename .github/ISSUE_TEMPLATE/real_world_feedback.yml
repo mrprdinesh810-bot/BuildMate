@@ -1,0 +1,31 @@
+name: Real-World Feedback
+description: Share how BuildMate worked on a real project (good, bad, or confusing).
+title: "[Feedback]: "
+labels: ["feedback"]
+body:
+  - type: input
+    id: project_type
+    attributes:
+      label: What did you build (or try to build)?
+      placeholder: "Offline Windows file organizer, web dashboard, etc."
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: AI Host & Mode
+      placeholder: "Claude Code / Guided mode"
+    validations:
+      required: true
+  - type: textarea
+    id: what_worked
+    attributes:
+      label: What worked well?
+    validations:
+      required: false
+  - type: textarea
+    id: what_missed
+    attributes:
+      label: What was confusing, missing, or overlooked?
+    validations:
+      required: true

@@ -1,0 +1,13 @@
+<svg width="320" height="80" viewBox="0 0 320 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="80" rx="14" fill="#1E2022" stroke="#34393E" stroke-width="2"/>
+  <g transform="translate(18, 14)">
+    <rect x="0" y="10" width="52" height="40" rx="10" fill="#2D3136" stroke="#6EE7B7" stroke-width="2.5"/>
+    <path d="M8 12 C8 -2, 44 -2, 44 12 Z" fill="#FBBF24"/>
+    <rect x="4" y="10" width="44" height="5" rx="2.5" fill="#F59E0B"/>
+    <circle cx="18" cy="30" r="4" fill="#6EE7B7"/>
+    <circle cx="34" cy="30" r="4" fill="#6EE7B7"/>
+  </g>
+  <text x="86" y="48" fill="#F3F4F6" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.5">BuildMate</text>
+  <rect x="245" y="25" width="54" height="24" rx="6" fill="#6EE7B7"/>
+  <text x="272" y="42" text-anchor="middle" fill="#1E2022" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="800">v1.8</text>
+</svg>

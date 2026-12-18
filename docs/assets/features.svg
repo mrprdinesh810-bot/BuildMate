@@ -1,0 +1,28 @@
+<svg width="1000" height="196" viewBox="0 0 1000 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="196" rx="16" fill="#1E2022" stroke="#34393E" stroke-width="2"/>
+    <g transform="translate(24, 24)">
+    <rect x="0" y="0" width="226" height="148" rx="12" fill="#141618" stroke="#34393E" stroke-width="1.5"/>
+    <rect x="16" y="18" width="36" height="6" rx="3" fill="#6EE7B7"/>
+    <text x="16" y="52" fill="#F3F4F6" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="700">Discovery First</text>
+    <text x="16" y="84" fill="#9CA3AF" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="13">Asks grouped questions, explains options,</text>
+    <text x="16" y="104" fill="#9CA3AF" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="13">and catches overlooked decisions.</text>
+  </g>  <g transform="translate(266, 24)">
+    <rect x="0" y="0" width="226" height="148" rx="12" fill="#141618" stroke="#34393E" stroke-width="1.5"/>
+    <rect x="16" y="18" width="36" height="6" rx="3" fill="#FBBF24"/>
+    <text x="16" y="52" fill="#F3F4F6" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="700">Guided or Autonomous</text>
+    <text x="16" y="84" fill="#9CA3AF" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="13">Waits at every milestone by default, or</text>
+    <text x="16" y="104" fill="#9CA3AF" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="13">delegates only what you allow.</text>
+  </g>  <g transform="translate(508, 24)">
+    <rect x="0" y="0" width="226" height="148" rx="12" fill="#141618" stroke="#34393E" stroke-width="1.5"/>
+    <rect x="16" y="18" width="36" height="6" rx="3" fill="#6EE7B7"/>
+    <text x="16" y="52" fill="#F3F4F6" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="700">Token-Efficient</text>
+    <text x="16" y="84" fill="#9CA3AF" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="13">Loads SKILL.md plus only the opening &amp;</text>
+    <text x="16" y="104" fill="#9CA3AF" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="13">section needed for the step.</text>
+  </g>  <g transform="translate(750, 24)">
+    <rect x="0" y="0" width="226" height="148" rx="12" fill="#141618" stroke="#34393E" stroke-width="1.5"/>
+    <rect x="16" y="18" width="36" height="6" rx="3" fill="#FB7185"/>
+    <text x="16" y="52" fill="#F3F4F6" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="700">3-Attempt Safety</text>
+    <text x="16" y="84" fill="#9CA3AF" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="13">Stops after 3 failed fixes, protects</text>
+    <text x="16" y="104" fill="#9CA3AF" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="13">privacy, and requires real proof.</text>
+  </g>
+</svg>

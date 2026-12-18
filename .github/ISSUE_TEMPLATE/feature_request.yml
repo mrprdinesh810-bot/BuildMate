@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest an improvement to BuildMate's workflow, helpers, or docs.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the gap or workflow friction you noticed.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Share your idea, keeping token efficiency and beginner clarity in mind.
+    validations:
+      required: true
